@@ -2,3 +2,4 @@
 - [[Quick Start|Quick Start]]
 - Subcommands
   - [[Gdvc‐(Init)|Gdvc‐(Init)]]
+  - [[Gdvc‐(Commit)|Gdvc‐(Commit)]]
