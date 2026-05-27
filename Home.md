@@ -1,23 +1,19 @@
-Geometry Dash Version Control
-======
+# Geometry Dash Version Control
+## Name
 
-NAME
-----
-Gdvc - Git for Geometry Dash levels 
+Gdvc - Git for Geometry Dash levels
 
-SYNOPSIS
---------
+## Synopsis
 ```
 gdvc [-v | --version] [-p | --path]
      <command> [<args>]
 ```
 
-DESCRIPTION
------------
+## Description
+
 Gdvc is a fast CLI interface for managing versions of your Geometry Dash levels using Git syntax.
 
-OPTIONS
--------
+## Options
 ```
 -v | --version
 	Prints the version of Gdvc.
@@ -28,8 +24,7 @@ OPTIONS
 	Prints the path to the `gdvc.exe` file in the file system.
 ```
 
-Example
--------
+## Example
 ```bash
 # Initialization of a level for Gdvc.
 gdvc init
