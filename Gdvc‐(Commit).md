@@ -5,7 +5,7 @@ gdvc-commit - Creates a backup of the entire level and saves it on your PC
 
 ## Synopsis
 ```
-gdvc commit [-m | --message <msg>]
+gdvc commit [-m | --message <msg>] [--amend]
 ```
 
 ## Description
@@ -17,6 +17,10 @@ Creates a backup of the entire level, compresses it, and saves it as a commit in
 ```
 -m | --message
 	Sets a message for the commit.
+```
+```
+--amend
+	Changes the last commit's message using the [-m | --message] flag.
 ```
 
 ## Example
