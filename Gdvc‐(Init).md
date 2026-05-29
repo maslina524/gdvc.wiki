@@ -5,7 +5,7 @@ gdvc-init - Initializes a level for Gdvc
 
 ## Synopsis
 ```
-gdvc init
+gdvc init [-q | --quiet]
 ```
 
 ## Description
