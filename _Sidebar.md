@@ -3,3 +3,4 @@
 - Subcommands
   - [[Gdvc‐(Init)|Gdvc‐(Init)]]
   - [[Gdvc‐(Commit)|Gdvc‐(Commit)]]
+  - [[Gdvc‐(Restore)|Gdvc‐(Restore)]]
